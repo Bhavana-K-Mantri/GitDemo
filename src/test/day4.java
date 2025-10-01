@@ -29,6 +29,8 @@ public class day4 {
 	public void LoginAPIHomeLoan()
 	{
 		//Rest API automation
-		System.out.println("APIloginHome");
+		System.out.println("APIloginHome1");
+		System.out.println("APIloginHome2");
+		System.out.println("APIloginHome3");
 	}
 }
