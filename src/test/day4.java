@@ -23,6 +23,9 @@ public class day4 {
 	{
 		//Appium
 		System.out.println("MobileloginHome");
+		System.out.println("MobileloginHome2");
+		System.out.println("MobileloginHome3");
+		System.out.println("MobileloginHome4");
 	}
 	
 	@Test

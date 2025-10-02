@@ -30,6 +30,8 @@ public void befoclas()
 	public void beforeevery()
 	{
 		System.out.println(" I will execute before every test method in day 3 class");
+		System.out.println(" I will execute before every test method in day 3 class2");
+		System.out.println(" I will execute before every test method in day 3 class3");
 	}
 	
 	@AfterMethod
@@ -45,6 +47,11 @@ public void befoclas()
 		
 	@Test(groups={"Smoke"})
 	public void MobileLogincarLoan()
+	{
+		//Appium
+		System.out.println("Mobilelogincar");
+	}
+	public void MobileLogincarLoan2()
 	{
 		//Appium
 		System.out.println("Mobilelogincar");
